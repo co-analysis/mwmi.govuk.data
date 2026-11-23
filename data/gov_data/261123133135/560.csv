@@ -1,0 +1,70 @@
+﻿Year,Month,Organisation name,Organisation type,"Main, parent or sponsoring department:","Payroll staff:
+AO/AA:
+Headcount","Payroll staff:
+AO/AA:
+Full-time equivalent","Payroll staff:
+EO:
+Headcount","Payroll staff:
+EO:
+Full-time equivalent","Payroll staff:
+SEO/HEO:
+Headcount","Payroll staff:
+SEO/HEO:
+Full-time equivalent","Payroll staff:
+Grade 6/7:
+Headcount","Payroll staff:
+Grade 6/7:
+Full-time equivalent","Payroll staff:
+SCS:
+Headcount","Payroll staff:
+SCS:
+Full-time equivalent","Payroll staff:
+Other, unknown, unspecified:
+Headcount","Payroll staff:
+Other, unknown, unspecified:
+Full-time equivalent","Payroll staff:
+Total:
+Headcount","Payroll staff:
+Total:
+Full-time equivalent","Non-payroll staff:
+Admin and Clerical:
+Headcount","Non-payroll staff:
+Admin and Clerical:
+Full-time equivalent","Non-payroll staff:
+Interim Managers & Specialist Contractors & Medical:
+Headcount","Non-payroll staff:
+Interim Managers & Specialist Contractors & Medical:
+Full-time equivalent","Non-payroll staff:
+Other Contingent labour:
+Headcount","Non-payroll staff:
+Other Contingent labour:
+Full-time equivalent","Non-payroll staff:
+Total Contingent labour:
+Headcount","Non-payroll staff:
+Total Contingent labour:
+Full-time equivalent","Non-payroll staff:
+Consultancy:
+Number of Contracts","Grand Total (workforce numbers):
+Headcount","Grand Total (workforce numbers):
+Full-time equivalent","Payroll staff costs:
+Salary","Payroll staff costs:
+Allowances","Payroll staff costs:
+Non-consolidated performance payments","Payroll staff costs:
+Overtime","Payroll staff costs:
+Employer pension contributions","Payroll staff costs:
+Employer national insurance contributions","Payroll staff costs:
+Total paybill","Non-Payroll staff costs:
+Contingent labour","Non-Payroll staff costs:
+Consultancy","Non-Payroll staff costs:
+Total staff costs",Grand Total paybill/staffing (payroll and non-payroll) costs
+2026,October,Department For Transport,Ministerial Department,Department For Transport,32,28.44,208,202.46,1311,1280.72,1518,1481.97,224,217.08,0,0,3293,3210.67,2,2,18,16.63,0,0,20,18.63,0,3313,3229.3," £17,670,604.14 "," £350,796.51 "," £379,992.62 "," £65,915.67 "," £5,087,775.07 "," £2,597,012.85 "," £26,152,096.86 "," £185,557.49 "," £3,511,876.59 "," £3,697,434.08 "," £29,849,530.94 "
+2026,October,Driver and Vehicle Licensing Agency,Executive Agency,Department For Transport,3832,3319.988649,910,860.3378378,1081,1044.445676,354,340.5891892,8,8,0,0,6185,5573.361351,0,0,0,0,0,0,0,0,0,6185,5573.361351," £16,561,316.79 "," £551,224.97 "," £533,879.65 "," £322,236.65 "," £4,922,152.23 "," £2,367,519.78 "," £25,258,330.07 ", £-   , £-   , £-   ," £25,258,330.07 "
+2026,October,Driver and Vehicle Standards Agency,Executive Agency,Department For Transport,1103,1031.52,2860,2620.9,1253,1218.35,206,201.27,11,11,0,0,5433,5083.04,1,1,13,13,0,0,14,14,0,5447,5097.04," £15,734,380.56 "," £1,134,239.60 "," £17,705.00 "," £694,739.92 "," £4,319,164.57 "," £2,349,930.78 "," £24,250,160.43 "," £216,533.04 ", £-   ," £216,533.04 "," £24,466,693.47 "
+2026,October,Maritime and Coastguard Agency,Executive Agency,Department For Transport,292,279.36,192,186.04,632,617.26,224,218.6,12,11.61,0,0,1352,1312.87,24,24,0,0,0,0,24,24,0,1376,1336.87," £4,955,471.57 "," £563,191.63 "," £94,800.00 "," £157,084.40 "," £1,433,440.39 "," £784,029.38 "," £7,988,017.37 "," £247,721.20 "," £59,789.18 "," £307,510.38 "," £8,295,527.75 "
+2026,October,Vehicle Certification Agency,Executive Agency,Department For Transport,36,31.75,69,64.88,165,159.88,5,4.6,1,1,8,8,284,270.11,0,0,0,0,0,0,0,0,0,284,270.11," £1,054,761.00 "," £17,075.00 "," £4,850.00 "," £14,683.96 "," £269,322.00 "," £139,822.00 "," £1,500,513.96 "," £65,044.00 ", £-   ," £65,044.00 "," £1,565,557.96 "
+2026,October,British Transport Police Authority,Executive Non-Departmental Public Body,Department For Transport,0,0,0,0,0,0,0,0,0,0,14,13.41,14,13.41,0,0,0,0,0,0,0,0,0,14,13.41," £85,649.77 "," £5,398.55 ", £-   , £-   ," £9,263.11 "," £11,575.21 "," £111,886.64 ", £-   , £-   , £-   ," £111,886.64 "
+2026,October,High Speed 2,Executive Non-Departmental Public Body,Department For Transport,53,53,77,77,511,506.33,880,870.27,307,305.37,0,0,1828,1811.97,0,0,84,83.2,0,0,84,83.2,0,1912,1895.17," £11,702,524.00 ", £-   , £-   , £-   ," £1,298,231.56 "," £1,445,523.40 "," £14,446,278.96 "," £955,130.77 ", £-   ," £955,130.77 "," £15,401,409.73 "
+2026,October,Northern Lighthouse Board,Executive Non-Departmental Public Body,Department For Transport,20,5,18,16.45,78,77.4,17,16.61,3,3,85,79.73,221,198.19,14,7.1,0,0,0,0,14,7.1,0,235,205.29," £853,524.13 "," £10,314.53 ", £-   ," £43,108.55 "," £249,143.34 "," £125,981.64 "," £1,282,072.19 "," £52,379.35 ", £-   ," £52,379.35 "," £1,334,451.54 "
+2026,October,Transport Focus,Executive Non-Departmental Public Body,Department For Transport,0,0,12,12,29,29,16,14.95,9,9,0,0,66,64.95,4,2.9,7,2.9,0,0,11,5.8,0,77,70.75," £309,618.00 ", £867.78 , £825.00 , £-   ," £84,879.00 "," £41,068.00 "," £437,257.78 "," £121,584.00 ", £-   ," £121,584.00 "," £558,841.78 "
+2026,October,Trinity House,Executive Non-Departmental Public Body,Department For Transport,0,0,0,0,0,0,0,0,0,0,320,308.22,320,308.22,16,11.8,0,0,0,0,16,11.8,0,336,320.02," £1,288,225.06 "," £4,761.45 ", £-   ," £43,355.53 "," £355,367.30 "," £183,294.38 "," £1,875,003.72 "," £65,389.97 ", £-   ," £65,389.97 "," £1,940,393.69 "
+2026,October,Active Travel England,Executive Non-Departmental Public Body,Department For Transport,0,0,7,6.567567568,45,43.42162162,53,51.66486487,4,4,0,0,109,105.6540541,0,0,4,4,0,0,4,4,0,113,109.6540541," £569,791.50 "," £18,286.18 ", £-   , £49.64 ," £165,774.14 "," £80,686.69 "," £834,588.15 ", £-   ,"-£107,244.66 ","-£107,244.66 "," £727,343.49 "

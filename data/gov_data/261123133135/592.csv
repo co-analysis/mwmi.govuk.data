@@ -1,0 +1,83 @@
+﻿Year,Month,Organisation name,Organisation type,"Main, parent or sponsoring department:","Payroll staff;
+AO/AA;
+Headcount","Payroll staff;
+AO/AA;
+Full-time equivalent","Payroll staff;
+EO;
+Headcount","Payroll staff;
+EO;
+Full-time equivalent","Payroll staff;
+SEO/HEO;
+Headcount","Payroll staff;
+SEO/HEO;
+Full-time equivalent","Payroll staff;
+Grade 6/7;
+Headcount","Payroll staff;
+Grade 6/7;
+Full-time equivalent","Payroll staff;
+SCS;
+Headcount","Payroll staff;
+SCS;
+Full-time equivalent","Payroll staff;
+Other, unknown, unspecified;
+Headcount","Payroll staff;
+Other, unknown, unspecified;
+Full-time equivalent","Payroll staff;
+Total;
+Headcount","Payroll staff;
+Total;
+Full-time equivalent","Non-payroll staff;
+Admin and Clerical;
+Headcount","Non-payroll staff;
+Admin and Clerical;
+Full-time equivalent","Non-payroll staff;
+Interim Managers & Specialist Contractors & Medical;
+Headcount","Non-payroll staff;
+Interim Managers & Specialist Contractors & Medical;
+Full-time equivalent","Non-payroll staff;
+Other Contingent labour;
+Headcount","Non-payroll staff;
+Other Contingent labour;
+Full-time equivalent","Non-payroll staff;
+Total Contingent labour;
+Headcount","Non-payroll staff;
+Total Contingent labour;
+Full-time equivalent","Non-payroll staff;
+Consultancy;
+Number of Contracts","Grand Total (workforce numbers);
+Headcount","Grand Total (workforce numbers);
+Full-time equivalent","Payroll staff costs;
+Salary","Payroll staff costs;
+Allowances","Payroll staff costs;
+Non-consolidated performance payments","Payroll staff costs;
+Overtime","Payroll staff costs;
+Employer pension contributions","Payroll staff costs;
+Employer national insurance contributions","Payroll staff costs;
+Total paybill","Non-Payroll staff costs;
+Contingent labour","Non-Payroll staff costs;
+Consultancy","Non-Payroll staff costs;
+Total staff costs",Grand Total paybill/staffing (payroll and non-payroll) costs
+2026,October,Department for Energy Security and Net Zero,Ministerial Department,Department for Energy Security and Net Zero,18,18,175,168.94,1921,1889.18,2196,2142.48,216,209.99,0,0,"4,526","4,429",0,0,74,66.2,0,0,74,66,22,"4,600","4,495","£20,936,868.00","£842,129.00","£407,850.00","£35,762.00","£6,170,352.00","£3,057,144.00","£31,450,105.00","£82,818.00","£672,514.00","£755,332.00","£32,205,437.00"
+2026,October,Civil Nuclear Police Authority,Executive non-departmental public body,Department for Energy Security and Net Zero,1596,1545.42,204,196.11,31,30.1,0,0,0,0,0,0,"1,831","1,772",0,0,3,3,0,0,3,3,0,"1,834","1,775","£7,123,795.06","£181,644.20",£0.00,"£745,053.77","£1,501,955.25","£1,122,056.44","£10,674,504.72",£0.00,£0.00,£0.00,"£10,674,504.72"
+2026,October,Mining Remediation Authority,Executive non-departmental public body,Department for Energy Security and Net Zero,0,0,50,46.7,305,293.1,133,130.3,2,2,0,0,490,472,21,19.4,0,0,0,0,21,19,0,511,492,"£1,834,763.71","£30,547.20","£4,807.21",£106.62,"£529,458.72","£503,354.50","£2,903,037.96","£174,467.72",£0.00,"£174,467.72","£3,077,505.68"
+2026,October,Committee on Climate Change,Executive non-departmental public body,Department for Energy Security and Net Zero,0,0,1,1,17,16.9,34,31.8,5,4.9,0,0,57,55,0,0,0,0,1,0.72,1,1,0,58,55,"£375,247.00",£0.00,£0.00,£0.00,"£88,418.00","£55,951.00","£519,616.00",£0.00,"£5,134.00","£5,134.00","£524,750.00"
+2026,October,Nuclear Decommissioning Authority,Executive non-departmental public body,Department for Energy Security and Net Zero,0,0,0,0,0,0,0,0,0,0,324,317.58,324,318,0,0,43,42.72,0,0,43,43,,367,360,"£2,706,088.20","£83,397.53",£0.00,£715.00,"£741,429.68","£425,985.50","£3,957,615.91","£1,046,793.51",£0.00,"£1,046,793.51","£5,004,409.42"
+2026,October,UK Atomic Energy Authority,Executive non-departmental public body,Department for Energy Security and Net Zero,64,59.2,298,291.23,1243,1213.95,551,531.6,146,143.64,116,116,"2,418","2,356",0,0,0,0,341,341,341,341,0,"2,759","2,697","£11,296,014.36","£7,328.16","£625,083.61","£56,831.98","£2,192,234.80","£1,719,009.34","£15,896,502.25","£5,398,655.64",£0.00,"£5,398,655.64","£21,295,157.89"
+2026,October,North Sea Transition Authority,Executive non-departmental public body,Department for Energy Security and Net Zero,0,0,9,8.87,116,112.05,100,97.84,7,7,0,0,232,226,0,0,0,0,0,0,0,0,0,232,226,"£1,523,156.62","£11,234.35","£8,850.00",£0.00,"£424,239.80","£212,380.98","£2,179,861.75",£0.00,£0.00,£0.00,"£2,179,861.75"
+2026,October,Office of Gas and Electricity Market,Non-Ministerial Department,Department for Energy Security and Net Zero,10,9.6,468,461.13,682,674.42,1319,1292.03,117,114.78,0,0,"2,596","2,552",32,32,108,106.82,0,0,140,139,0,"2,736","2,691","£10,375,889.11","£57,223.74",£0.00,"£30,117.75","£2,853,038.76","£1,402,645.09","£14,718,914.45","£1,524,137.00","£347,029.00","£1,871,166.00","£16,590,080.45"
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
