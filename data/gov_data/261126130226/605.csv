@@ -1,0 +1,90 @@
+Year,Month,Organisation name,Organisation type,"Main, parent or sponsoring department:","Payroll staff;
+AO/AA;
+Headcount","Payroll staff;
+AO/AA;
+Full-time equivalent","Payroll staff;
+EO;
+Headcount","Payroll staff;
+EO;
+Full-time equivalent","Payroll staff;
+SEO/HEO;
+Headcount","Payroll staff;
+SEO/HEO;
+Full-time equivalent","Payroll staff;
+Grade 6/7;
+Headcount","Payroll staff;
+Grade 6/7;
+Full-time equivalent","Payroll staff;
+SCS;
+Headcount","Payroll staff;
+SCS;
+Full-time equivalent","Payroll staff;
+Other, unknown, unspecified;
+Headcount","Payroll staff;
+Other, unknown, unspecified;
+Full-time equivalent","Payroll staff;
+Total;
+Headcount","Payroll staff;
+Total;
+Full-time equivalent","Non-payroll staff;
+Admin and Clerical;
+Headcount","Non-payroll staff;
+Admin and Clerical;
+Full-time equivalent","Non-payroll staff;
+Interim Managers & Specialist Contractors & Medical;
+Headcount","Non-payroll staff;
+Interim Managers & Specialist Contractors & Medical;
+Full-time equivalent","Non-payroll staff;
+Other Contingent labour;
+Headcount","Non-payroll staff;
+Other Contingent labour;
+Full-time equivalent","Non-payroll staff;
+Total Contingent labour;
+Headcount","Non-payroll staff;
+Total Contingent labour;
+Full-time equivalent","Non-payroll staff;
+Consultancy;
+Number of Contracts","Grand Total (workforce numbers);
+Headcount","Grand Total (workforce numbers);
+Full-time equivalent","Payroll staff costs;
+Salary","Payroll staff costs;
+Allowances","Payroll staff costs;
+Non-consolidated performance payments","Payroll staff costs;
+Overtime","Payroll staff costs;
+Employer pension contributions","Payroll staff costs;
+Employer national insurance contributions","Payroll staff costs;
+Total paybill","Non-Payroll staff costs;
+Contingent labour","Non-Payroll staff costs;
+Consultancy","Non-Payroll staff costs;
+Total staff costs",Grand Total paybill/staffing (payroll and non-payroll) costs
+2026,October,"Department for Environment, Food and Rural Affairs",Ministerial Department,"Department for Environment, Food and Rural Affairs",57.00,53.09,378.00,361.47,3408.00,3292.68,2885.00,2784.59,235.00,228.41,,,"6,963","6,720",16,16.00,162,161.80,3.00,3.00,181,181,10.00,"7,144","6,901","£32,020,625.97","£773,199.54","£425,608.01","£102,192.77","£8,624,315.94","£5,926,124.58","£47,872,066.81","£3,246,222.78","£2,981,097.30","£6,227,320.08","£54,099,386.89"
+2026,October,Animal and Plant Health Agency,Executive Agency,"Department for Environment, Food and Rural Affairs",827.00,759.74,853.00,815.89,1293.00,1244.39,359.00,341.77,8.00,8.00,,,"3,340","3,170",108,108.00,26,26.00,,,134,134,,"3,474","3,304","£10,144,448.79","£498,369.59","£46,400.00","£284,946.08","£3,003,056.26","£1,444,380.98","£15,421,601.70","£941,176.40",£844.86,"£942,021.26","£16,363,622.96"
+2026,October,"Centre for Environment, Fisheries and Aquaculture Science",Executive Agency,"Department for Environment, Food and Rural Affairs",12.00,11.51,98.00,91.24,349.00,331.16,166.00,153.85,4.00,4.00,0.00,0.00,629,592,,,,,1.00,1.00,1,1,0.00,630,593,"£2,219,857.24","£13,559.72",,"£129,525.45","£636,629.82","£329,491.70","£3,329,063.93","£6,389.75",£0.00,"£6,389.75","£3,335,453.68"
+2026,October,Rural Payments Agency,Executive Agency,"Department for Environment, Food and Rural Affairs",1189.00,1075.55,572.00,530.81,554.00,527.24,122.00,119.06,6.00,6.00,,,"2,443","2,259",6,6.00,1,1.00,1.00,1.00,8,8,0.00,"2,451","2,267","£6,195,446.88","£2,019.28","£7,950.00","£124,480.20","£1,774,399.67","£801,639.73","£8,905,935.76","£62,365.81",,"£62,365.81","£8,968,301.57"
+2026,October,Veterinary Medicines Directorate,Executive Agency,"Department for Environment, Food and Rural Affairs",17.00,16.46,31.00,30.21,87.00,85.59,74.00,73.34,2.00,2.00,0.00,0.00,211,208,21,20.00,0,0.00,0.00,0.00,21,20,4.00,232,228,"£875,622.74","£37,161.04",£0.00,"£3,773.91","£262,436.95","£130,515.09","£1,309,509.73","£138,411.61","£115,500.92","£253,912.53","£1,563,422.26"
+2026,October,Agriculture and Horticulture Development Board,Executive Non-Departmental Public Body,"Department for Environment, Food and Rural Affairs",0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,366.00,351.56,366,352,0,0.00,0,0.00,0.00,0.00,0,0,0.00,366,352,"£1,466,384.27","£55,015.34",£0.00,£0.00,"£135,362.64","£208,297.69","£1,865,059.94",£0.00,£0.00,£0.00,"£1,865,059.94"
+2026,October,Consumer Council for Water,Executive Non-Departmental Public Body,"Department for Environment, Food and Rural Affairs",2.00,1.86,25.00,23.15,29.00,28.81,26.00,24.84,5.00,5.00,,,87,84,,,0,0.00,0.00,0.00,0,0,0.00,87,84,"£298,133.27","£1,152.71",,£169.88,"£83,849.53","£40,040.23","£423,345.62","£5,012.87",,"£5,012.87","£428,358.49"
+2026,October,Environment Agency,Executive Non-Departmental Public Body,"Department for Environment, Food and Rural Affairs",805.00,771.90,2217.00,2129.74,7573.00,7234.50,3422.00,3261.83,142.00,138.75,,,"14,159","13,537",86,79.46,393,338.54,,,479,418,8.00,"14,638","13,955","£48,214,618.96","£501,186.27",£0.00,"£1,445,686.20","£7,257,752.53","£6,649,030.62","£64,068,274.58",,,£0.00,"£64,068,274.58"
+2026,October,Joint Nature Conservation Committee,Executive Non-Departmental Public Body,"Department for Environment, Food and Rural Affairs",6.00,4.60,17.00,17.00,219.00,210.88,47.00,45.10,4.00,4.00,0.00,0.00,293,282,0,0.00,2,2.00,0.00,0.00,2,2,0.00,295,284,"£948,324.64","£22,043.08",£0.00,"£12,754.80","£273,253.64","£128,040.65","£1,384,416.81","£15,556.01",£0.00,"£15,556.01","£1,399,972.82"
+2026,October,Marine Management Organisation,Executive Non-Departmental Public Body,"Department for Environment, Food and Rural Affairs",16.00,14.03,110.00,108.19,235.00,225.51,91.00,88.86,7.00,6.70,8.00,8.00,467,451,,,,,38.00,37.00,38,37,0.00,505,488,"£1,472,148.17","£45,360.33","£241,123.00","£46,787.55","£444,378.90","£213,213.17","£2,463,011.12","£283,263.59",,"£283,263.59","£2,746,274.71"
+2026,October,Natural England,Executive Non-Departmental Public Body,"Department for Environment, Food and Rural Affairs",24.00,21.43,219.00,204.34,2087.00,1947.52,476.00,452.74,30.00,28.20,1.00,1.00,"2,837","2,655",4,4.00,10,10.00,2.00,2.00,16,16,1.00,"2,853","2,671","£9,467,049.70","£54,433.99",£0.00,"£10,459.40","£2,749,313.10","£1,255,812.78","£13,537,068.97","£112,043.18","£341,718.00","£453,761.18","£13,990,830.15"
+2026,October,"Royal Botanic Gardens, Kew",Executive Non-Departmental Public Body,"Department for Environment, Food and Rural Affairs",315.00,202.37,271.00,214.06,407.00,384.35,108.00,105.10,17.00,17.00,74.00,73.22,"1,192",996,0,0.00,9,9.00,0.00,0.00,9,9,,"1,201","1,005","£3,695,750.64","£19,522.45",,"£32,152.99","£604,567.76","£490,987.48","£4,842,981.32","£94,530.45",,"£94,530.45","£4,937,511.77"
+2026,October,Sea Fish Industry Authority,Executive Non-Departmental Public Body,"Department for Environment, Food and Rural Affairs",18.00,15.82,30.00,28.90,23.00,23.00,,,4.00,4.00,7.00,7.00,82,79,,,,,,,0,0,0.00,82,79,"£290,661.83","£4,043.99",£0.00,,"£28,722.27","£35,343.14","£358,771.23",£0.00,,£0.00,"£358,771.23"
+2026,October,The Office for Environmental Protection,Executive Non-Departmental Public Body,"Department for Environment, Food and Rural Affairs",0.00,0.00,2.00,2.00,30.00,28.01,47.00,44.68,5.00,5.00,0.00,0.00,84,80,,,,,0.00,0.00,0,0,0.00,84,80,"£395,023.02",£0.00,"£26,100.00",£0.00,"£114,928.24","£59,161.62","£595,212.88",,,£0.00,"£595,212.88"
+,,,,,,,,,,,,,,,,,0,0,,,,,,,0,0,,0,0,,,,,,,£0.00,,,£0.00,£0.00
+,,,,,,,,,,,,,,,,,0,0,,,,,,,0,0,,0,0,,,,,,,£0.00,,,£0.00,£0.00
+,,,,,,,,,,,,,,,,,0,0,,,,,,,0,0,,0,0,,,,,,,£0.00,,,£0.00,£0.00
+,,,,,,,,,,,,,,,,,0,0,,,,,,,0,0,,0,0,,,,,,,£0.00,,,£0.00,£0.00
+,,,,,,,,,,,,,,,,,0,0,,,,,,,0,0,,0,0,,,,,,,£0.00,,,£0.00,£0.00
+,,,,,,,,,,,,,,,,,0,0,,,,,,,0,0,,0,0,,,,,,,£0.00,,,£0.00,£0.00
+,,,,,,,,,,,,,,,,,0,0,,,,,,,0,0,,0,0,,,,,,,£0.00,,,£0.00,£0.00
+,,,,,,,,,,,,,,,,,0,0,,,,,,,0,0,,0,0,,,,,,,£0.00,,,£0.00,£0.00
+,,,,,,,,,,,,,,,,,0,0,,,,,,,0,0,,0,0,,,,,,,£0.00,,,£0.00,£0.00
+,,,,,,,,,,,,,,,,,0,0,,,,,,,0,0,,0,0,,,,,,,£0.00,,,£0.00,£0.00
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
