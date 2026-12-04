@@ -1,0 +1,68 @@
+﻿Year,Month,Organisation name,Organisation type,"Main, parent or sponsoring department:","Payroll staff;
+AO/AA;
+Headcount","Payroll staff;
+AO/AA;
+Full-time equivalent","Payroll staff;
+EO;
+Headcount","Payroll staff;
+EO;
+Full-time equivalent","Payroll staff;
+SEO/HEO;
+Headcount","Payroll staff;
+SEO/HEO;
+Full-time equivalent","Payroll staff;
+Grade 6/7;
+Headcount","Payroll staff;
+Grade 6/7;
+Full-time equivalent","Payroll staff;
+SCS;
+Headcount","Payroll staff;
+SCS;
+Full-time equivalent","Payroll staff;
+Other, unknown, unspecified;
+Headcount","Payroll staff;
+Other, unknown, unspecified;
+Full-time equivalent","Payroll staff;
+Total;
+Headcount","Payroll staff;
+Total;
+Full-time equivalent","Non-payroll staff;
+Admin and Clerical;
+Headcount","Non-payroll staff;
+Admin and Clerical;
+Full-time equivalent","Non-payroll staff;
+Interim Managers & Specialist Contractors & Medical;
+Headcount","Non-payroll staff;
+Interim Managers & Specialist Contractors & Medical;
+Full-time equivalent","Non-payroll staff;
+Other Contingent labour;
+Headcount","Non-payroll staff;
+Other Contingent labour;
+Full-time equivalent","Non-payroll staff;
+Total Contingent labour;
+Headcount","Non-payroll staff;
+Total Contingent labour;
+Full-time equivalent","Non-payroll staff;
+Consultancy;
+Number of Contracts","Grand Total (workforce numbers);
+Headcount","Grand Total (workforce numbers);
+Full-time equivalent","Payroll staff costs;
+Salary","Payroll staff costs;
+Allowances","Payroll staff costs;
+Non-consolidated performance payments","Payroll staff costs;
+Overtime","Payroll staff costs;
+Employer pension contributions","Payroll staff costs;
+Employer national insurance contributions","Payroll staff costs;
+Total paybill","Non-Payroll staff costs;
+Contingent labour","Non-Payroll staff costs;
+Consultancy","Non-Payroll staff costs;
+Total staff costs",Grand Total paybill/staffing (payroll and non-payroll) costs
+2026,October,"Ministry of Housing, Communities and Local Government",Ministerial Department,"Ministry of Housing, Communities and Local Government",33.00,31.61,177.00,170.79,1476.00,1438.24,1962.00,1906.00,183.00,176.04,3.00,3.00,"3,834","3,725.7",0,0.00,0,0.00,34.00,32.60,34,33,47.00,"3,915","3,805","£17,554,143.78","£604,651.88","£66,639.99","£33,599.69","£5,157,999.32","£2,494,491.16","£25,911,525.82","£488,971.26","£1,245,845.00","£1,734,816.26","£27,646,342.08"
+2026,October,Planning Inspectorate,Executive Agency,"Ministry of Housing, Communities and Local Government",154.00,139.80,110.00,104.50,288.00,276.90,571.00,527.80,6.00,5.90,0.00,0.00,"1,129","1,055",4,4.00,0,0.00,73.00,28.04,77,32,0.00,"1,206","1,087","£5,085,321.14","£31,245.28",£0.00,£437.66,"£1,475,657.03","£693,583.80","£7,286,244.91","£159,323.95",£0.00,"£159,323.95","£7,445,568.86"
+2026,October,Queen Elizabeth II Conference Centre,Executive Agency,"Ministry of Housing, Communities and Local Government",1.00,1.00,15.00,14.80,32.00,32.00,3.00,3.00,3.00,3.00,5.00,5.00,59,59,0,0.00,0,0.00,0.00,0.00,0,0,3.00,62,62,"£237,929.92","£2,345.33","£6,250.00","£23,018.90","£68,469.78","£36,946.77","£374,960.70","£64,852.08","£13,560.00","£78,412.08","£453,372.78"
+2026,October,Homes England,Executive Non-Departmental Public Body,"Ministry of Housing, Communities and Local Government",0.00,0.00,156.00,150.39,1166.00,1144.48,313.00,310.28,51.00,51.00,0.00,0.00,"1,686","1,656",34,33.60,70,69.00,0.00,0.00,104,103,0.00,"1,790","1,759","£9,758,691.44","£202,326.52","£11,562.00","£9,720.55","£1,751,839.48","£1,389,127.26","£13,123,267.25","£1,346,718.11",£0.00,"£1,346,718.11","£14,469,985.36"
+2026,October,Housing Ombudsman Service,Executive Non-Departmental Public Body,"Ministry of Housing, Communities and Local Government",0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,704.00,688.22,704,688,24,24.00,0,0.00,0.00,0.00,24,24,0.00,728,712,"£2,696,383.17","£16,322.00",£0.00,"£59,599.59","£674,988.09","£480,929.73","£3,928,222.58","£96,221.97",£0.00,"£96,221.97","£4,024,444.55"
+2026,October,HM Land Registry,Non-Ministerial Department,"Ministry of Housing, Communities and Local Government",1490.00,1367.83,2623.00,2311.68,2902.00,2599.87,410.00,389.77,35.00,34.54,0.00,0.00,"7,460","6,704",0,0.00,217,217.00,0.00,0.00,217,217,4.00,"7,681","6,925","£23,080,678.22","£401,446.24",£0.00,"£2,732,132.90","£6,332,159.66","£6,963,180.67","£39,509,597.69","£740,576.35",£0.00,"£740,576.35","£40,250,174.04"
+2026,October,Leasehold Advisory Service,Executive Non-Departmental Public Body,"Ministry of Housing, Communities and Local Government",0.00,0.00,4.00,4.00,21.00,19.00,20.00,19.60,1.00,1.00,0.00,0.00,46,44,0,0.00,0,0.00,0.00,0.00,0,0,0.00,46,44,"£197,811.58",£0.00,£0.00,£0.00,"£19,781.16","£25,866.81","£243,459.55",£0.00,£0.00,£0.00,"£243,459.55"
+2026,October,Regulator of Social Housing,Executive Non-Departmental Public Body,"Ministry of Housing, Communities and Local Government",20.00,19.90,80.00,77.60,147.00,143.90,106.00,102.30,9.00,9.00,0.00,0.00,362,353,0,0.00,0,0.00,0.00,0.00,0,0,0.00,362,353,"£1,841,897.00","£23,578.00","£107,604.00",£0.00,"£513,070.00","£271,640.00","£2,757,789.00",£0.00,£0.00,£0.00,"£2,757,789.00"
+2026,October,Valuation Tribunal Service,Executive Non-Departmental Public Body,"Ministry of Housing, Communities and Local Government",20.00,19.73,5.00,5.00,33.00,32.53,5.00,5.00,1.00,1.00,0.00,0.00,64,63,0,0.00,0,0.00,0.00,0.00,0,0,0.00,64,63,"£303,779.54","£1,254.23",£0.00,£0.00,"£38,892.25","£41,555.33","£385,481.35",£0.00,£0.00,£0.00,"£385,481.35"
