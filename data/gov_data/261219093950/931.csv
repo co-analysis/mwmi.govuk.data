@@ -1,0 +1,83 @@
+﻿Year,Month,Organisation name,Organisation type,"Main, parent or sponsoring department:","Payroll staff;
+AO/AA;
+Headcount","Payroll staff;
+AO/AA;
+Full-time equivalent","Payroll staff;
+EO;
+Headcount","Payroll staff;
+EO;
+Full-time equivalent","Payroll staff;
+SEO/HEO;
+Headcount","Payroll staff;
+SEO/HEO;
+Full-time equivalent","Payroll staff;
+Grade 6/7;
+Headcount","Payroll staff;
+Grade 6/7;
+Full-time equivalent","Payroll staff;
+SCS;
+Headcount","Payroll staff;
+SCS;
+Full-time equivalent","Payroll staff;
+Other, unknown, unspecified;
+Headcount","Payroll staff;
+Other, unknown, unspecified;
+Full-time equivalent","Payroll staff;
+Total;
+Headcount","Payroll staff;
+Total;
+Full-time equivalent","Non-payroll staff;
+Admin and Clerical;
+Headcount","Non-payroll staff;
+Admin and Clerical;
+Full-time equivalent","Non-payroll staff;
+Interim Managers & Specialist Contractors & Medical;
+Headcount","Non-payroll staff;
+Interim Managers & Specialist Contractors & Medical;
+Full-time equivalent","Non-payroll staff;
+Other Contingent labour;
+Headcount","Non-payroll staff;
+Other Contingent labour;
+Full-time equivalent","Non-payroll staff;
+Total Contingent labour;
+Headcount","Non-payroll staff;
+Total Contingent labour;
+Full-time equivalent","Non-payroll staff;
+Consultancy;
+Number of Contracts","Grand Total (workforce numbers);
+Headcount","Grand Total (workforce numbers);
+Full-time equivalent","Payroll staff costs;
+Salary","Payroll staff costs;
+Allowances","Payroll staff costs;
+Non-consolidated performance payments","Payroll staff costs;
+Overtime","Payroll staff costs;
+Employer pension contributions","Payroll staff costs;
+Employer national insurance contributions","Payroll staff costs;
+Total paybill","Non-Payroll staff costs;
+Contingent labour","Non-Payroll staff costs;
+Consultancy","Non-Payroll staff costs;
+Total staff costs",Grand Total paybill/staffing (payroll and non-payroll) costs
+2026,November,"Foreign, Commonwealth & Development Office",Ministerial Department,"Foreign, Commonwealth & Development Office",283,274.99,571,562.69,2809,2787.94,2948,2903.05,466,462.61,0,0,"7,077","6,991",25,25,162,162,2,2,189,189,0,"7,266","7,180","£36,373,900.68","£2,073,868.44",£0.00,"£243,398.78","£9,534,028.78","£4,322,078.65","£52,547,275.33","£4,051,588.41",£0.00,"£4,051,588.41","£56,598,863.74"
+2026,November,Wilton Park Executive Agency,Executive Agency,"Foreign, Commonwealth & Development Office",12,9.08,27,24.09,33,29.9,13,12.23,5,5,0,0,90,80,0,0,0,0,0,0,0,0,0,90,80,"£314,569.29","£2,423.86","£6,197.13",£0.00,"£91,563.98","£43,171.33","£457,925.59",£0.00,£0.00,£0.00,"£457,925.59"
+2026,November,British Council,Executive Non-Departmental Public Body,"Foreign, Commonwealth & Development Office",1,1,132,128.14,556,528.74,277,269.68,120,118.4,0,0,"1,086","1,046",63,48.1,30,26.15,0,0,93,74,0,"1,179","1,120","£4,808,126.73","£371,572.70",£0.00,"£5,893.44","£391,557.76","£630,769.62","£6,207,920.25","£3,111,800.95",£0.00,"£3,111,800.95","£9,319,721.20"
+2026,November,Great Britain - China Centre,Executive Non-Departmental Public Body,"Foreign, Commonwealth & Development Office",0,0,1,0.8,7,7,3,1.93,1,1,0,0,12,11,0,0,1,1,0,0,1,1,0,13,12,"£45,788.93",£0.00,£0.00,£0.00,"£3,719.28","£5,678.14","£55,186.35","£5,374.95",£0.00,"£5,374.95","£60,561.30"
+2026,November,Marshall Aid Commemoration Commission,Executive Non-Departmental Public Body,"Foreign, Commonwealth & Development Office",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,£0.00,£0.00,£0.00,£0.00,£0.00,£0.00,£0.00,£0.00,£0.00,£0.00,£0.00
+2026,November,Westminster Foundation for Democracy,Executive Non-Departmental Public Body,"Foreign, Commonwealth & Development Office",0,0,8,8,30,29.26,29,28.52,2,1.9,0,0,69,68,0,0,1,1,0,0,1,1,0,70,69,"£324,111.74",£0.00,£0.00,£0.00,"£90,598.24","£41,712.13","£456,422.11","£10,702.00",£0.00,"£10,702.00","£467,124.11"
+2026,November,FCDO Services,Executive Agency,"Foreign, Commonwealth & Development Office",118,115.72,280,276.83,605,594.19,225,210.86,8,8,0,0,"1,236","1,206",23,23,64,64,0,0,87,87,0,"1,323","1,293","£4,782,587.39","£665,362.33","£5,000.00","£435,975.76","£1,381,118.02","£705,770.59","£7,975,814.09","£1,018,706.34",£0.00,"£1,018,706.34","£8,994,520.43"
+2026,November,Independent Commission for Aid Impact,Executive Non-Departmental Public Body,"Foreign, Commonwealth & Development Office",0,0,0,0,0,0,0,0,0,0,10,6,10,6,0,0,0,0,0,0,0,0,0,10,6,£0.00,£0.00,£0.00,£0.00,£0.00,£0.00,£0.00,£0.00,£0.00,£0.00,£0.00
+2026,November,Commonwealth Scholarship Commission,Executive Non-Departmental Public Body,"Foreign, Commonwealth & Development Office",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,£0.00,£0.00,£0.00,£0.00,£0.00,£0.00,£0.00,£0.00,£0.00,£0.00,£0.00
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
